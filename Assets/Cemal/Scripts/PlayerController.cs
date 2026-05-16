@@ -92,13 +92,21 @@ public class PlayerController : MonoBehaviour
         animator.SetFloat("VerticalVelocity", rb.linearVelocity.y);
     }
 
-    private void FlipSprite()
+private void FlipSprite()
+{
+    Vector3 scale = transform.localScale;
+
+    if (horizontalInput > 0)
     {
-        if (horizontalInput > 0)
-            transform.localScale = new Vector3(spriteScale, spriteScale, 1f);
-        else if (horizontalInput < 0)
-            transform.localScale = new Vector3(-spriteScale, spriteScale, 1f);
+        scale.x = Mathf.Abs(scale.x);
     }
+    else if (horizontalInput < 0)
+    {
+        scale.x = -Mathf.Abs(scale.x);
+    }
+
+    transform.localScale = scale;
+}
 
     private void HandleInteraction()
     {
