@@ -15,6 +15,9 @@ public class PlayerController : MonoBehaviour
     public bool useWASD = true;
     public float interactRange = 1f;
 
+    [Header("Sprite")]
+    public float spriteScale = 1.5f;
+
     private Rigidbody2D rb;
     private float horizontalInput;
     private bool isGrounded;
@@ -51,6 +54,7 @@ public class PlayerController : MonoBehaviour
     private void ReadInput()
     {
         horizontalInput = 0f;
+
         if (useWASD)
         {
             if (Input.GetKey(KeyCode.A)) horizontalInput = -1f;
@@ -75,7 +79,25 @@ public class PlayerController : MonoBehaviour
 
     private void CheckGround()
     {
-        isGrounded = groundCheck != null && Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        isGrounded = groundCheck != null &&
+                     Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+    }
+
+    private void UpdateAnimator()
+    {
+        if (animator == null) return;
+
+        animator.SetFloat("Speed", Mathf.Abs(horizontalInput));
+        animator.SetBool("IsGrounded", isGrounded);
+        animator.SetFloat("VerticalVelocity", rb.linearVelocity.y);
+    }
+
+    private void FlipSprite()
+    {
+        if (horizontalInput > 0)
+            transform.localScale = new Vector3(spriteScale, spriteScale, 1f);
+        else if (horizontalInput < 0)
+            transform.localScale = new Vector3(-spriteScale, spriteScale, 1f);
     }
 
     private void HandleInteraction()
@@ -94,59 +116,45 @@ public class PlayerController : MonoBehaviour
         if (inventory.HasStar()) return;
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
+
         foreach (Collider2D hit in hits)
         {
             Star star = hit.GetComponent<Star>();
+
             if (star != null && !star.isInsertedInDoor)
             {
-                // Envanter içindeki isDarkColor kuralına göre toplar
                 inventory.PickupStar(star);
                 break;
             }
         }
     }
 
-private void DropStar()
+    private void DropStar()
     {
         if (!inventory.HasStar()) return;
 
-        // Ayar Değişkenleri
-        float yanaBırakmaMesafesi = 0.8f; // Karakterin ne kadar önüne düşsün?
-        float asagiIndirmeMiktari = 0.6f; // Karakterin merkezinden ne kadar aşağı düşsün? (Ayak hizası için)
+        float yanaBirakmaMesafesi = 0.8f;
+        float asagiIndirmeMiktari = 0.6f;
 
-        // Karakterin baktığı yöne göre sağa veya sola ofset ver
-        Vector3 sideOffset = (transform.localScale.x > 0 ? Vector3.right : Vector3.left) * yanaBırakmaMesafesi;
-        
-        // Yıldızı karakterin merkezinden biraz aşağıya ve biraz önüne konumlandır
+        Vector3 sideOffset = (transform.localScale.x > 0 ? Vector3.right : Vector3.left) * yanaBirakmaMesafesi;
         Vector3 dropPosition = transform.position + sideOffset + (Vector3.down * asagiIndirmeMiktari);
-        
+
         inventory.DropStar(dropPosition);
     }
 
     private void TryUseSocket()
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
+
         foreach (Collider2D hit in hits)
         {
             DoorSocket socket = hit.GetComponent<DoorSocket>();
+
             if (socket != null)
             {
                 socket.Interact(inventory);
                 break;
             }
         }
-    }
-
-    private void FlipSprite()
-    {
-        if (horizontalInput > 0) transform.localScale = new Vector3(1.5f, 1.5f, 1f);
-        else if (horizontalInput < 0) transform.localScale = new Vector3(-1.5f, 1.5f, 1f);
-    }
-
-    private void UpdateAnimator()
-    {
-        if (animator == null) return;
-        animator.SetFloat("Speed", Mathf.Abs(horizontalInput));
-        animator.SetBool("IsGrounded", isGrounded);
     }
 }
