@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 104273312}
   - component: {fileID: 104273316}
   - component: {fileID: 104273317}
+  - component: {fileID: 104273318}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -251,7 +252,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4723107735738678597, guid: b90bc1a685e043647bcc3fda496c56b7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -321,8 +322,23 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   useWASD: 1
-  interactRange: 1
+  interactRange: 2
   spriteScale: 1.5
+--- !u!114 &104273318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 104273311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1319566df3ca994ca3ce52ac8c1f620, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
+  carriedStar: {fileID: 0}
+  isBlackPlayer: 0
+  slotIcon: {fileID: 0}
 --- !u!1 &203844586
 GameObject:
   m_ObjectHideFlags: 0

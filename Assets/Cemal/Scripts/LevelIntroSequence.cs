@@ -13,6 +13,7 @@ public class LevelIntroSequence : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AudioClip doorCloseClip;
     [SerializeField] private float unlockDelay = 0.5f;
+    [SerializeField] private Animator playerAnimator;
 
     private void Start()
     {
@@ -70,12 +71,33 @@ public class LevelIntroSequence : MonoBehaviour
     }
 
     private void SetPlayerControl(bool isEnabled)
+{
+    if (playerController != null)
     {
-        if (playerController != null)
+        playerController.enabled = isEnabled;
+    }
+
+    if (playerAnimator != null)
+    {
+        playerAnimator.SetFloat("Speed", 0f);
+        playerAnimator.SetBool("IsGrounded", true);
+        playerAnimator.SetFloat("VerticalVelocity", 0f);
+
+        if (!isEnabled)
         {
-            playerController.enabled = isEnabled;
+            playerAnimator.Play("Player_Idle", 0, 0f);
         }
     }
+
+    Rigidbody2D rb = playerController != null 
+        ? playerController.GetComponent<Rigidbody2D>() 
+        : null;
+
+    if (rb != null && !isEnabled)
+    {
+        rb.linearVelocity = Vector2.zero;
+    }
+}
 
     private void UpdateSilhouetteFacing(Vector3 targetPosition)
     {
