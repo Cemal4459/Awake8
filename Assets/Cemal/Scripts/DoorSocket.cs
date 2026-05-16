@@ -21,27 +21,20 @@ public class DoorSocket : MonoBehaviour
         if(doorRenderer != null) doorRenderer.sprite = closedDoorSprite;
     }
 
-    public void Interact(PlayerInventory playerInv)
+public void Interact(PlayerInventory playerInv)
+{
+    if (!isOpened)
     {
-        if (!isOpened)
+        if (playerInv.HasStar() && playerInv.carriedStar.starColor == requiredColor)
         {
-            if (playerInv.HasStar() && playerInv.carriedStar.starColor == requiredColor)
-            {
-                PlaceStar(playerInv);
-            }
-        }
-        else
-        {
-            if (!playerInv.HasStar() && insertedStar.isDarkColor == playerInv.isBlackPlayer)
-            {
-                RemoveStar(playerInv);
-            }
-            else if (insertedStar.isDarkColor != playerInv.isBlackPlayer)
-            {
-                Debug.Log("Bu yıldız senin karakterine ait değil, geri alamazsın!");
-            }
+            PlaceStar(playerInv);
         }
     }
+    else
+    {
+        Debug.Log("Bu anahtar zaten kapıya takıldı, geri alınamaz.");
+    }
+}
 
     // "protected virtual" yaptık ki SpecialDoorSocket burayı genişletebilsin
     protected virtual void PlaceStar(PlayerInventory playerInv)

@@ -119,26 +119,49 @@ private void FlipSprite()
         if (Input.GetKeyDown(useKey)) TryUseSocket();
     }
 
-    private void TryPickupStar()
+private void TryPickupStar()
+{
+    Debug.Log("E basıldı.");
+
+    if (inventory == null)
     {
-        if (inventory.HasStar()) return;
+        Debug.LogError("PlayerInventory yok.");
+        return;
+    }
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
+    if (inventory.HasStar())
+    {
+        Debug.Log("Zaten elde yıldız/anahtar var.");
+        return;
+    }
 
-        foreach (Collider2D hit in hits)
+    Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
+    Debug.Log("Yakındaki collider sayısı: " + hits.Length);
+
+    foreach (Collider2D hit in hits)
+    {
+        Debug.Log("Yakında bulunan obje: " + hit.name);
+
+        Star star = hit.GetComponent<Star>();
+
+        if (star != null && !star.isInsertedInDoor)
         {
-            Star star = hit.GetComponent<Star>();
-
-            if (star != null && !star.isInsertedInDoor)
-            {
-                inventory.PickupStar(star);
-                break;
-            }
+            Debug.Log("Star bulundu: " + star.name);
+            inventory.PickupStar(star);
+            return;
         }
     }
 
+    Debug.LogWarning("Yakında Star scriptli obje bulunamadı.");
+}
+
     private void DropStar()
     {
+        if (inventory == null)
+{
+    Debug.LogError("PlayerInventory yok! Player objesine PlayerInventory scriptini ekle.");
+    return;
+}
         if (!inventory.HasStar()) return;
 
         float yanaBirakmaMesafesi = 0.8f;
@@ -152,6 +175,11 @@ private void FlipSprite()
 
     private void TryUseSocket()
     {
+        if (inventory == null)
+{
+    Debug.LogError("PlayerInventory yok! Player objesine PlayerInventory scriptini ekle.");
+    return;
+}
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
 
         foreach (Collider2D hit in hits)
