@@ -1,0 +1,1017 @@
+fileFormatVersion: 2
+guid: 570db84151036454cbba5c3f6b34b691
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7753068981538726430
+    second: white-white_jump_0
+  - first:
+      213: 6962497243871876763
+    second: white-white_jump_1
+  - first:
+      213: -6102897224338022284
+    second: white-white_jump_2
+  - first:
+      213: -1880840688974890391
+    second: white-white_jump_3
+  - first:
+      213: 4452478055693969950
+    second: white-white_jump_4
+  - first:
+      213: -876409292542831299
+    second: white-white_jump_5
+  - first:
+      213: -8212294295591280526
+    second: white-white_jump_6
+  - first:
+      213: 1996950368458470201
+    second: white-white_jump_7
+  - first:
+      213: 5136407487639963307
+    second: white-white_jump_8
+  - first:
+      213: 2347195686159904871
+    second: white-white_jump_9
+  - first:
+      213: 2931363995235426476
+    second: white-white_jump_10
+  - first:
+      213: -2700705947987287185
+    second: white-white_jump_11
+  - first:
+      213: -585307863293263356
+    second: white-white_jump_12
+  - first:
+      213: -384128512511848371
+    second: white-white_jump_13
+  - first:
+      213: 7674658808428836895
+    second: white-white_jump_14
+  - first:
+      213: -6092497966180100332
+    second: white-white_jump_15
+  - first:
+      213: -1979397772878706
+    second: white-white_jump_16
+  - first:
+      213: 4577802788224497464
+    second: white-white_jump_17
+  - first:
+      213: -2641042436462370951
+    second: white-white_jump_18
+  - first:
+      213: -7000706920555462092
+    second: white-white_jump_19
+  - first:
+      213: -6429316207376183272
+    second: white-white_jump_20
+  - first:
+      213: 5435170144259451503
+    second: white-white_jump_21
+  - first:
+      213: -9065430498356654644
+    second: white-white_jump_22
+  - first:
+      213: -5791060948757414820
+    second: white-white_jump_23
+  - first:
+      213: 5620686107466058189
+    second: white-white_jump_24
+  - first:
+      213: 757317054933149471
+    second: white-white_jump_25
+  - first:
+      213: -2893945016381023597
+    second: white-white_jump_26
+  - first:
+      213: -4778133469486820088
+    second: white-white_jump_27
+  - first:
+      213: 5252673897418566989
+    second: white-white_jump_28
+  - first:
+      213: -443663406321177515
+    second: white-white_jump_29
+  - first:
+      213: -2835498738479881598
+    second: white-white_jump_30
+  - first:
+      213: 2967461606178687695
+    second: white-white_jump_31
+  - first:
+      213: 9011893488662294472
+    second: white-white_jump_32
+  - first:
+      213: -1879262413332332716
+    second: white-white_jump_33
+  - first:
+      213: -2539819798827158565
+    second: white-white_jump_34
+  - first:
+      213: 7178681041052848602
+    second: white-white_jump_35
+  - first:
+      213: -4091186466077000627
+    second: white-white_jump_36
+  - first:
+      213: -3824785008051335371
+    second: white-white_jump_37
+  - first:
+      213: -526041181588394796
+    second: white-white_jump_38
+  - first:
+      213: 2664223968967001597
+    second: white-white_jump_39
+  - first:
+      213: 6425474080712292161
+    second: white-white_jump_40
+  - first:
+      213: -3123398528062213173
+    second: white-white_jump_41
+  - first:
+      213: 3853530576899469354
+    second: white-white_jump_42
+  - first:
+      213: -5600094971951559779
+    second: white-white_jump_43
+  - first:
+      213: 3164491056615330132
+    second: white-white_jump_44
+  - first:
+      213: -3585351505609425725
+    second: white-white_jump_45
+  - first:
+      213: 7739217379435132538
+    second: white-white_jump_46
+  - first:
+      213: 9008319567810878064
+    second: white-white_jump_47
+  - first:
+      213: 6170193190319583760
+    second: white-white_jump_48
+  - first:
+      213: -7718413436720812674
+    second: white-white_jump_49
+  - first:
+      213: 9173476918119109173
+    second: white-white_jump_50
+  - first:
+      213: 342752182447501347
+    second: white-white_jump_51
+  - first:
+      213: 1435690651970792381
+    second: white-white_jump_52
+  - first:
+      213: 3965563022843250154
+    second: white-white_jump_53
+  - first:
+      213: 7490470277489567819
+    second: white-white_jump_54
+  - first:
+      213: 6389860887001263723
+    second: white-white_jump_55
+  - first:
+      213: 9211112074168718603
+    second: white-white_jump_56
+  - first:
+      213: 8150416428472791046
+    second: white-white_jump_57
+  - first:
+      213: 3006496199326752240
+    second: white-white_jump_58
+  - first:
+      213: 5703058199114072749
+    second: white-white_jump_59
+  - first:
+      213: 3515441183323120660
+    second: white-white_jump_60
+  - first:
+      213: -3526434394100287006
+    second: white-white_jump_61
+  - first:
+      213: -3261636426126607431
+    second: white-white_jump_62
+  - first:
+      213: 2479660867474554878
+    second: white-white_jump_63
+  - first:
+      213: -2698607709163273869
+    second: white-white_jump_64
+  - first:
+      213: 763057712062424697
+    second: white-white_jump_65
+  - first:
+      213: -4612259362244540510
+    second: white-white_jump_66
+  - first:
+      213: -6651182548960043656
+    second: white-white_jump_67
+  - first:
+      213: 7184059415580375141
+    second: white-white_jump_68
+  - first:
+      213: -6505442754708174364
+    second: white-white_jump_69
+  - first:
+      213: 7986470430402774312
+    second: white-white_jump_70
+  - first:
+      213: -4027971019441568977
+    second: white-white_jump_71
+  - first:
+      213: 6538876429185641281
+    second: white-white_jump_72
+  - first:
+      213: -2815843553188677143
+    second: white-white_jump_73
+  - first:
+      213: 9079589590758987478
+    second: white-white_jump_74
+  - first:
+      213: -8608462945782165038
+    second: white-white_jump_75
+  - first:
+      213: 9084077687027503060
+    second: white-white_jump_76
+  - first:
+      213: 1103529633999988142
+    second: white-white_jump_77
+  - first:
+      213: -144032122726018187
+    second: white-white_jump_78
+  - first:
+      213: 6912001726228447643
+    second: white-white_jump_79
+  - first:
+      213: 998502513296570666
+    second: white-white_jump_80
+  - first:
+      213: 2549363246865725783
+    second: white-white_jump_81
+  - first:
+      213: -7570792869106024002
+    second: white-white_jump_82
+  - first:
+      213: 944245645380454216
+    second: white-white_jump_83
+  - first:
+      213: -8066613644932642315
+    second: white-white_jump_84
+  - first:
+      213: 8743775307437020502
+    second: white-white_jump_85
+  - first:
+      213: -3789837354297116603
+    second: white-white_jump_86
+  - first:
+      213: 3215761140138570841
+    second: white-white_jump_87
+  - first:
+      213: -4782089777639512386
+    second: white-white_jump_88
+  - first:
+      213: -525309906980576156
+    second: white-white_jump_89
+  - first:
+      213: 2886343274082384593
+    second: white-white_jump_90
+  - first:
+      213: -7222298346810565539
+    second: white-white_jump_91
+  - first:
+      213: 4179612528872423580
+    second: white-white_jump_92
+  - first:
+      213: 6623472707217928540
+    second: white-white_jump_93
+  - first:
+      213: 6953559387651541114
+    second: white-white_jump_94
+  - first:
+      213: 5477808026406235604
+    second: white-white_jump_95
+  - first:
+      213: -5480992645566648780
+    second: white-white_jump_96
+  - first:
+      213: -3340244090647610789
+    second: white-white_jump_97
+  - first:
+      213: -130413729749461149
+    second: white-white_jump_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: white-white_jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1227b3492f689b60800000000000000
+      internalID: 7753068981538726430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b969e9aba52cf9060800000000000000
+      internalID: 6962497243871876763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4706d9a1f472e4ba0800000000000000
+      internalID: -6102897224338022284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96afc86cb59e5e5e0800000000000000
+      internalID: -1880840688974890391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a6cdf83316acd30800000000000000
+      internalID: 4452478055693969950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d351220546e56d3f0800000000000000
+      internalID: -876409292542831299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270a05849d1180e80800000000000000
+      internalID: -8212294295591280526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9337d02a7c796bb10800000000000000
+      internalID: 1996950368458470201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_8
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6cf6a656f284740800000000000000
+      internalID: 5136407487639963307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_9
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760f3e36a0ae29020800000000000000
+      internalID: 2347195686159904871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0a06bc50c4ea820800000000000000
+      internalID: 2931363995235426476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63ee6fcf3a258ad0800000000000000
+      internalID: -2700705947987287185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4028924799190e7f0800000000000000
+      internalID: -585307863293263356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40d1af272d4baaf0800000000000000
+      internalID: -384128512511848371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1839b0368dd18a60800000000000000
+      internalID: 7674658808428836895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4179b031169137ba0800000000000000
+      internalID: -6092497966180100332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cd0ea8fb7f8fff0800000000000000
+      internalID: -1979397772878706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837f9e3b16f978f30800000000000000
+      internalID: 4577802788224497464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f9de995e1295bd0800000000000000
+      internalID: -2641042436462370951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4324ca7a52e78de90800000000000000
+      internalID: -7000706920555462092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8105eae29fa76c6a0800000000000000
+      internalID: -6429316207376183272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6aa46e037a9d6b40800000000000000
+      internalID: 5435170144259451503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd85711efe113280800000000000000
+      internalID: -9065430498356654644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c7dacdfb402afa0800000000000000
+      internalID: -5791060948757414820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white-white_jump_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9cc7d2c30b00e40800000000000000
+      internalID: 5620686107466058189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6a2cf2f5bce59ad40a125d6e65e9aa18
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      white-white_jump_0: 7753068981538726430
+      white-white_jump_1: 6962497243871876763
+      white-white_jump_10: 2931363995235426476
+      white-white_jump_11: -2700705947987287185
+      white-white_jump_12: -585307863293263356
+      white-white_jump_13: -384128512511848371
+      white-white_jump_14: 7674658808428836895
+      white-white_jump_15: -6092497966180100332
+      white-white_jump_16: -1979397772878706
+      white-white_jump_17: 4577802788224497464
+      white-white_jump_18: -2641042436462370951
+      white-white_jump_19: -7000706920555462092
+      white-white_jump_2: -6102897224338022284
+      white-white_jump_20: -6429316207376183272
+      white-white_jump_21: 5435170144259451503
+      white-white_jump_22: -9065430498356654644
+      white-white_jump_23: -5791060948757414820
+      white-white_jump_24: 5620686107466058189
+      white-white_jump_3: -1880840688974890391
+      white-white_jump_4: 4452478055693969950
+      white-white_jump_5: -876409292542831299
+      white-white_jump_6: -8212294295591280526
+      white-white_jump_7: 1996950368458470201
+      white-white_jump_8: 5136407487639963307
+      white-white_jump_9: 2347195686159904871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
