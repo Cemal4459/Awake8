@@ -3,38 +3,39 @@ using UnityEngine;
 public class SignSocket : MonoBehaviour
 {
     [Header("Ayarlar")]
-    public StarColor requiredColor; 
-    public GameObject starOnSign; 
+    public StarColor requiredColor;
+    public GameObject starOnSign;
 
     [Header("Hedef Engeller (Çoklu)")]
-    // Buraya Inspector'dan istediğin kadar engel ekleyebilirsin
-    public GlobalToggleObject[] targetHazards; 
+    public GlobalToggleObject[] targetHazards;
 
     [Header("Durum")]
     public Star insertedStar;
+
     [SerializeField] private bool playerInside = false;
     private PlayerInventory currentInventory;
 
     private void Awake()
     {
-        if (starOnSign != null) starOnSign.SetActive(false);
+        if (starOnSign != null)
+            starOnSign.SetActive(false);
     }
 
     private void Update()
     {
         if (playerInside && Input.GetKeyDown(KeyCode.F))
         {
-            Debug.Log("F tuşu algılandı, Interact çağrılıyor!");
+            Debug.Log("F tuşu algılandı, SignSocket Interact çağrılıyor!");
             Interact();
         }
     }
 
     public void Interact()
     {
-        // SENİN ÇALIŞAN GARANTİ ÇÖZÜMÜN (Dokunmadım)
         if (currentInventory == null)
         {
             Collider2D[] hitColliders = Physics2D.OverlapCircleAll(transform.position, 2f);
+
             foreach (var hit in hitColliders)
             {
                 if (hit.CompareTag("Player"))
@@ -45,21 +46,29 @@ public class SignSocket : MonoBehaviour
             }
         }
 
-        if (currentInventory == null) 
+        if (currentInventory == null)
         {
-            Debug.LogError("ANALİZ: Karakter bulundu ama PlayerInventory scriptine ulaşılamıyor!");
+            Debug.LogError("Karakter bulundu ama PlayerInventory scriptine ulaşılamıyor!");
             return;
         }
 
         if (insertedStar == null)
         {
-            if (currentInventory.carriedStar != null)
+            Star star = currentInventory.GetLastStar();
+
+            if (star == null)
             {
-                if (currentInventory.carriedStar.starColor == requiredColor)
-                {
-                    PlaceStar();
-                }
+                Debug.Log("Oyuncuda takılacak yıldız yok.");
+                return;
             }
+
+            if (star.starColor != requiredColor)
+            {
+                Debug.Log("Bu tabelaya yanlış renkte yıldız takılamaz.");
+                return;
+            }
+
+            PlaceStar(star);
         }
         else
         {
@@ -67,41 +76,56 @@ public class SignSocket : MonoBehaviour
         }
     }
 
-    private void PlaceStar()
+    private void PlaceStar(Star star)
     {
-        insertedStar = currentInventory.carriedStar;
-        currentInventory.carriedStar = null;
-        
-        if (starOnSign != null) starOnSign.SetActive(true); 
+        insertedStar = star;
 
-        // LİSTEDEKİ TÜM ENGELLERİ TETİKLE
+        currentInventory.RemoveStar(star);
+
+        if (starOnSign != null)
+            starOnSign.SetActive(true);
+
         ToggleAllHazards();
-        
+
         currentInventory.UpdateUI();
+
+        Debug.Log("Tabelaya yıldız takıldı: " + star.name);
     }
 
     private void RemoveStar()
     {
-        currentInventory.PickupStar(insertedStar);
-        
-        if (starOnSign != null) starOnSign.SetActive(false);
+        if (insertedStar == null)
+            return;
 
-        // LİSTEDEKİ TÜM ENGELLERİ TETİKLE
+        if (currentInventory.IsFull())
+        {
+            Debug.Log("Envanter dolu, tabeladaki yıldız geri alınamaz!");
+            return;
+        }
+
+        currentInventory.AddStar(insertedStar);
+
+        if (starOnSign != null)
+            starOnSign.SetActive(false);
+
         ToggleAllHazards();
-        
+
+        Debug.Log("Tabeladaki yıldız geri alındı: " + insertedStar.name);
+
         insertedStar = null;
+
         currentInventory.UpdateUI();
     }
 
-    // Yeni eklenen fonksiyon: Listedeki her şeyi tek tek tetikler
     private void ToggleAllHazards()
     {
-        if (targetHazards != null && targetHazards.Length > 0)
+        if (targetHazards == null || targetHazards.Length == 0)
+            return;
+
+        foreach (GlobalToggleObject hazard in targetHazards)
         {
-            foreach (GlobalToggleObject hazard in targetHazards)
-            {
-                if (hazard != null) hazard.Toggle();
-            }
+            if (hazard != null)
+                hazard.Toggle();
         }
     }
 
@@ -111,6 +135,9 @@ public class SignSocket : MonoBehaviour
         {
             playerInside = true;
             currentInventory = other.GetComponent<PlayerInventory>();
+
+            if (currentInventory == null)
+                Debug.LogError("Player objesinde PlayerInventory yok!");
         }
     }
 

@@ -129,11 +129,11 @@ private void TryPickupStar()
         return;
     }
 
-    if (inventory.HasStar())
-    {
-        Debug.Log("Zaten elde yıldız/anahtar var.");
-        return;
-    }
+if (inventory.IsFull())
+{
+    Debug.Log("Envanter dolu.");
+    return;
+}
 
     Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRange);
     Debug.Log("Yakındaki collider sayısı: " + hits.Length);

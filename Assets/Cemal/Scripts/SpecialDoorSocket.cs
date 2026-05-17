@@ -5,10 +5,10 @@ public class SpecialDoorSocket : DoorSocket
     [Header("Bu Kapıya Özel Engel")]
     public GlobalToggleObject linkedHazard;
 
-    protected override void PlaceStar(PlayerInventory playerInv)
+    protected override void PlaceStar(PlayerInventory playerInv, Star star)
     {
         // Önce normal kapı işlemlerini yap
-        base.PlaceStar(playerInv);
+        base.PlaceStar(playerInv, star);
 
         // Sonra engeli tetikle
         if (linkedHazard != null)
