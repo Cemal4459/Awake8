@@ -221,7 +221,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
   carriedStars: []
-  maxCarryCount: 3
+  maxCarryCount: 4
   isBlackPlayer: 0
   slotIcon: {fileID: 0}
 --- !u!82 &5599027826798216650
