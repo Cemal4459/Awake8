@@ -8,38 +8,57 @@ public class SceneFader : MonoBehaviour
     public Image fadeImage;
     public float fadeSpeed = 1.5f;
 
-    void Start()
+    private bool isFading = false;
+
+    private void Start()
     {
-        // Sahne açıldığında ekran yavaşça aydınlanır
-        StartCoroutine(FadeIn());
+        if (fadeImage != null)
+        {
+            fadeImage.gameObject.SetActive(true);
+            fadeImage.color = new Color(0, 0, 0, 1);
+            StartCoroutine(FadeIn());
+        }
     }
 
     public void FadeTo(string sceneName)
     {
-        // Başka bir sahneye geçerken çağrılacak fonksiyon
-        StartCoroutine(FadeOut(sceneName));
+        if (!isFading)
+        {
+            StartCoroutine(FadeOut(sceneName));
+        }
     }
 
-    IEnumerator FadeIn()
+    private IEnumerator FadeIn()
     {
+        isFading = true;
+
         float alpha = 1f;
-        while (alpha > 0)
+
+        while (alpha > 0f)
         {
             alpha -= Time.deltaTime * fadeSpeed;
             fadeImage.color = new Color(0, 0, 0, alpha);
             yield return null;
         }
+
+        fadeImage.color = new Color(0, 0, 0, 0);
+        isFading = false;
     }
 
-    IEnumerator FadeOut(string sceneName)
+    private IEnumerator FadeOut(string sceneName)
     {
+        isFading = true;
+
         float alpha = 0f;
-        while (alpha < 1)
+
+        while (alpha < 1f)
         {
             alpha += Time.deltaTime * fadeSpeed;
             fadeImage.color = new Color(0, 0, 0, alpha);
             yield return null;
         }
+
+        fadeImage.color = new Color(0, 0, 0, 1);
         SceneManager.LoadScene(sceneName);
     }
 }

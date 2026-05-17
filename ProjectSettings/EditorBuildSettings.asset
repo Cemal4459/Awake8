@@ -15,8 +15,14 @@ EditorBuildSettings:
     path: Assets/Cemal/Scenes/CreditsScene.unity
     guid: 2e5babc13847db34abaa993d7bf76eaf
   - enabled: 1
+    path: Assets/Cemal/Scenes/CutScene.unity
+    guid: 4df8c402ebb85a44db191708d38d3f73
+  - enabled: 1
     path: Assets/Cemal/Scenes/Awake1.unity
     guid: 44083fb08ef4c0f4396c084e7fb0cc22
+  - enabled: 1
+    path: Assets/Cemal/Scenes/Awake2.unity
+    guid: 85b428a84462960458474e9cc8303eae
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
