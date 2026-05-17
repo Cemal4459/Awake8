@@ -23,9 +23,14 @@ public class PlayerController : MonoBehaviour
     private bool isGrounded;
     private PlayerInventory inventory;
     private Animator animator;
+    [Header("Footstep Sound")]
+public AudioSource footstepSource;
+public AudioClip grassWalkClip;
 
     private void Awake()
     {
+        if (footstepSource == null)
+    footstepSource = GetComponent<AudioSource>();
         rb = GetComponent<Rigidbody2D>();
         inventory = GetComponent<PlayerInventory>();
         animator = GetComponent<Animator>();
@@ -42,7 +47,7 @@ public class PlayerController : MonoBehaviour
         {
             Jump();
         }
-
+        HandleFootstepSound();
         HandleInteraction();
     }
 
@@ -193,4 +198,27 @@ if (inventory.IsFull())
             }
         }
     }
+    private void HandleFootstepSound()
+{
+    if (footstepSource == null || grassWalkClip == null) return;
+
+    bool isMoving = Mathf.Abs(horizontalInput) > 0.1f;
+
+    if (isMoving && isGrounded)
+    {
+        if (!footstepSource.isPlaying)
+        {
+            footstepSource.clip = grassWalkClip;
+            footstepSource.loop = true;
+            footstepSource.Play();
+        }
+    }
+    else
+    {
+        if (footstepSource.isPlaying)
+        {
+            footstepSource.Stop();
+        }
+    }
+}
 }

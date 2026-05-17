@@ -1992,8 +1992,7 @@ MonoBehaviour:
   closedDoorSprite: {fileID: 7440981132975211316, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
   starsOnDoor:
   - {fileID: 0}
-  insertedStars:
-  - {fileID: 0}
+  insertedStars: []
 --- !u!61 &1148215859
 BoxCollider2D:
   m_ObjectHideFlags: 0
