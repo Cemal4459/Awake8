@@ -491,7 +491,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1319566df3ca994ca3ce52ac8c1f620, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
-  carriedStar: {fileID: 0}
+  carriedStars: []
+  maxCarryCount: 3
   isBlackPlayer: 0
   slotIcon: {fileID: 0}
 --- !u!1 &203844586
@@ -963,11 +964,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorSocket
   requiredColor: 8
+  requiredKeyCount: 4
   doorRenderer: {fileID: 232939736}
   openDoorSprite: {fileID: 702437253302840433, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
   closedDoorSprite: {fileID: 7440981132975211316, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
-  starOnDoor: {fileID: 0}
-  insertedStar: {fileID: 0}
+  starsOnDoor:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  insertedStars: []
 --- !u!61 &232939735
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1275,11 +1281,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorSocket
   requiredColor: 8
+  requiredKeyCount: 1
   doorRenderer: {fileID: 311020554}
   openDoorSprite: {fileID: 702437253302840433, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
   closedDoorSprite: {fileID: 7440981132975211316, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
-  starOnDoor: {fileID: 0}
-  insertedStar: {fileID: 0}
+  starsOnDoor: []
+  insertedStars: []
 --- !u!61 &311020553
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3615,11 +3622,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorSocket
   requiredColor: 8
+  requiredKeyCount: 1
   doorRenderer: {fileID: 1420257963}
   openDoorSprite: {fileID: 702437253302840433, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
   closedDoorSprite: {fileID: 7440981132975211316, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
-  starOnDoor: {fileID: 0}
-  insertedStar: {fileID: 0}
+  starsOnDoor: []
+  insertedStars: []
 --- !u!61 &1420257962
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3928,11 +3936,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorSocket
   requiredColor: 8
+  requiredKeyCount: 1
   doorRenderer: {fileID: 1624341119}
   openDoorSprite: {fileID: 702437253302840433, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
   closedDoorSprite: {fileID: 7440981132975211316, guid: 53296a69e62029b4da6daff0cdee144f, type: 3}
-  starOnDoor: {fileID: 0}
-  insertedStar: {fileID: 0}
+  starsOnDoor: []
+  insertedStars: []
 --- !u!61 &1624341118
 BoxCollider2D:
   m_ObjectHideFlags: 0
