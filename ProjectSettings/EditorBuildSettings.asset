@@ -29,6 +29,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Cemal/Scenes/Awake4.unity
     guid: 66ac5950241c28443a3664fbb2b42927
+  - enabled: 1
+    path: Assets/Cemal/Scenes/Awake5.unity
+    guid: eaab0e8e5512159448bdc845a060f7bf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
