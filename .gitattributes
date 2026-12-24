@@ -2,4 +2,4 @@
 * text=auto
 
 # Unity TextMesh Pro package shaders
-"Assets/TextMesh Pro/Shaders/**" linguist-vendored
+Assets/TextMesh?Pro/Shaders/** linguist-vendored
